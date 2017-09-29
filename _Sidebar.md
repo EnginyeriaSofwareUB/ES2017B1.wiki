@@ -6,7 +6,7 @@
 * [[Jugabilidad]]
 * [[Argumento]]
 * [[Personajes]]
-  * [[Especialidad]]
+  * [[Especialidades]]
   * [[Animales]]
   * [[Cazadores]]
 * [[Armas y objetos]]
