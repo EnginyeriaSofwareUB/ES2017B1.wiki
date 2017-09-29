@@ -1,0 +1,13 @@
+Habrá tres roles:
+* Destructor
+* Ágil
+* Preciso
+
+==Destructor==
+(...)
+
+==Ágil==
+(...)
+
+==Preciso==
+(...)
