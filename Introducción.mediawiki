@@ -8,6 +8,6 @@ Cada personaje tendrá inicialmente 2 objetos en su inventario y a lo largo de l
 
 Una vez empieza la partida habrá un orden de secuencia de personajes que se elige aleatoriamente y en las rondas posteriores este orden se mantiene, seguidamente los personajes intentaran cumplir su objetivo. Durante el transcurso del juego puede aparecer objetos que beneficiaran o perjudicaran al personaje.
 
-El juego finalizará cuando un equipo logre eliminar al equipo contrario.
+El juego finalizará cuando un equipo logre eliminar al equipo contrario o cuando uno de los jugadores se retire del juego (pierde).
 
 
