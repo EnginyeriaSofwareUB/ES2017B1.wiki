@@ -2,9 +2,9 @@
 * [[Home]]
 ***
 
-**Game**
-* [[Gameplay]]
-* [[Plot]]
-* [[Characters]]
-* [[Weapons and objects]]
-* [[Maps]]
+**Juego**
+* [[Jugabilidad]]
+* [[Argumento]]
+* [[Personajes]]
+* [[Armas y objetos]]
+* [[Mapas]]
