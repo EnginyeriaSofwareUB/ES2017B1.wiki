@@ -1,10 +1,14 @@
 Tendremos 2 tipos de personajes. Una estará formado por animales y el otro por cazadores.
-Los 2 personajes podran realizar 3 acciones básicas:
+Tanto los cazadores como los animales tendrán 3 tipos de acciones básicas y 3 roles.
+Las acciones básicas serán:
 * Caminar
 * Saltar
 * Atacar
+Y los roles serán:
+* Destructor
+* Ágil
+* Preciso
+Respecto a los roles habrá,cada personaje tendrá solamente uno de ellos.
+
 Cada personaje empezará con un inventario de 2 objetos, con capacidad máxima de 5.
 Tendrá una barra de vida y de estamina limitada, que irá aumentado o disminuyendo según el transcurso de la partida.
-Los personajes puede tener 3 tipos de roles:
-* Destructor
-* 
