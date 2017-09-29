@@ -12,5 +12,4 @@
 * [[Armas y objetos]]
   * [[Armas]]
   * [[Objetos]]
-    * [[Cajas]]
 * [[Mapas]]
