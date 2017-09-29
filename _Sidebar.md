@@ -4,7 +4,7 @@
 
 **Juego**
 * [[Introducción]]
-* [[Jugabilidad]]
+* [[Mapas]]
 * [[Personajes]]
   * [[Animales]]
   * [[Cazadores]]
@@ -12,4 +12,4 @@
 * [[Objetos]]
   * [[Armas]]
   * [[Cajas]]
-* [[Mapas]]
+* [[Jugabilidad]]
