@@ -3,8 +3,8 @@
 ***
 
 **Juego**
+* [[Introducción]]
 * [[Jugabilidad]]
-* [[Argumento]]
 * [[Personajes]]
   * [[Especialidades]]
   * [[Animales]]
