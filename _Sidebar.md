@@ -8,7 +8,7 @@
 * [[Personajes]]
   * [[Animales]]
   * [[Cazadores]]
-  * [[Especialidades]]
+  * [[Roles]]
 * [[Objetos]]
   * [[Armas]]
   * [[Cajas]]
