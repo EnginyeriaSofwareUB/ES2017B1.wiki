@@ -1,7 +1,10 @@
-__FORCETOC__
-
-==prova==
-asd
-
-==prova2==
-sdas
+Tendremos 2 tipos de personajes. Una estará formado por animales y el otro por cazadores.
+Los 2 personajes podran realizar 3 acciones básicas:
+* Caminar
+* Saltar
+* Atacar
+Cada personaje empezará con un inventario de 2 objetos, con capacidad máxima de 5.
+Tendrá una barra de vida y de estamina limitada, que irá aumentado o disminuyendo según el transcurso de la partida.
+Los personajes puede tener 3 tipos de roles:
+* Destructor
+* 
