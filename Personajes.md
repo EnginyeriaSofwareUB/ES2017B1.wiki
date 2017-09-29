@@ -1,5 +1,5 @@
-__FORCETOC__
 
-==Titol1==
 
-==titol2==
+# Titol1
+
+# titol2
