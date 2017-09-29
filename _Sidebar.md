@@ -4,7 +4,6 @@
 
 **Juego**
 * [[Jugabilidad]]
-  * [[]]
 * [[Argumento]]
 * [[Personajes]]
   * [[Especialidad]]
@@ -15,4 +14,3 @@
   * [[Objetos]]
     * [[Cajas]]
 * [[Mapas]]
-  * [[]]
