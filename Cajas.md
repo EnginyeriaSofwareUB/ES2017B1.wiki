@@ -1,12 +1,12 @@
-Éstas cajas pueden ser de 2 tipos:
+Aparacerán ubicadas aleatoriamente a lo largo de la  partida y éstas pueden ser de 2 tipos:
 
-- Bonificaciones: Son cajas que ayudan al jugador_
+1) Bonificaciones: Son cajas que ayudan al jugador_
   - caja de vida.
   - caja de estamina.
   - Arma
 
 
-- Cajas trampa
+2) Cajas trampa
   - bomba
   - perder turno
   - perder estamina
