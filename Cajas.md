@@ -11,7 +11,7 @@ Aparacerán ubicadas aleatoriamente en el escenario a lo largo de la  partida, y
  <tr>
   <td>Arma</td>  
   <td>Objeto para atacar al enemigo</td>  
-  <td>incrementa el inventario del personaje</td>
+  <td>Incrementa el inventario del personaje</td>
  </tr>
  <tr>
   <td>Caja de Vida</td>
