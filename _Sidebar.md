@@ -2,10 +2,10 @@
 * [[Introducción]]
 * [[Mapas]]
 * [[Personajes]]
-  * [Animales](#id3)
-  * [Cazadores](#id4)
+  * [[Animales]]
+  * [[Cazadores]]
   * [[Roles]]
 * [[Objetos]]
-  * [Armas](#id1)
-  * [Cajas](#id2)
+  * [[Armas]]
+  * [[Cajas]]
 * [[Jugabilidad]]
