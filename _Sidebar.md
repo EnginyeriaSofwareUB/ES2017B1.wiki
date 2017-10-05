@@ -1,7 +1,3 @@
-**Wiki**
-* [[Home]]
-***
-
 **Juego**
 * [[Introducción]]
 * [[Mapas]]
