@@ -11,25 +11,22 @@ Aparacerán ubicadas aleatoriamente en el escenario a lo largo de la  partida, y
  <tr>
   <td>Arma</td>  
   <td>Objeto para atacar al enemigo</td>  
-  <td>incrementa el inventario</td>
+  <td>incrementa el inventario del personaje</td>
  </tr>
  <tr>
   <td>Caja de Vida</td>
-  <td>El personaje que lo adquiere gana una vida </td>
-  <td>1</td>
+  <td>El personaje que lo adquiere gana un porcentaje vida </td>
+  <td>25%-50%</td>
  </tr>
- <tr>
-  <td>Caja de Estamina</td>
-  <td>El personaje que lo adquiere gana estamina </td>
-  <td>25</td>
- </tr>
+
 </table>                   
  
 
 2) Cajas trampa: 
    Las trampas conforman una de las herramientas del Jugador para hacer eliminar al enemigo. Consumen
-   parte de los recursos del protagonista y pueden ser útil para impedir el avance del enemigo o para
-   infligirle daño si se este se topa con una. Son elementos estáticos que se encontraran aleatoriamente en el escenario y son los siguientes:
+   parte de los recursos del personaje y pueden ser útil para impedir el avance del enemigo o para
+   infligirle daño si se este se topa con una. Son elementos estáticos que se encontraran aleatoriamente en el escenario y 
+   son los siguientes:
 
  <table>
 <tr>
