@@ -2,7 +2,7 @@ El juego tendrá una serie de objetos y estos son de 2 tipos:
 - Armas
 - Cajas
 
-## Armas<a name="id1"></a>
+## Armas<a name="id3"></a>
 
 Estas armas son la herramienta principal de cada personaje con el que atacará a su enemigo.
 
