@@ -1,47 +1,70 @@
 El juego tendrá una serie de objetos y estos son de 2 tipos:
 - Armas
 - Cajas
-s
 
-s
+## Armas<a name="id1"></a>
 
-d
+Estas armas son la herramienta principal de cada personaje con el que atacará a su enemigo.
 
-ds
+Cada personaje empieza con 1 arma:
+- Pistola. (...?)
 
-f
+## Cajas<a name="id2"></a>
 
-sdf
+Aparacerán ubicadas aleatoriamente en el escenario a lo largo de la  partida, y éstas pueden ser de 2 tipos:
 
-sd
+1) Cajas Bonificaciones: Son cajas que benefician al jugador para lograr su objetivo y son las siguientes:
 
-ds
+<table>
+ <tr>
+  <td><b>Bonificación</b></td>
+  <td><b>Descripción<b></td>
+  <td><b>Ganancia<b></td>
+ </tr>
+ <tr>
+  <td>Arma</td>  
+  <td>Objeto para atacar al enemigo</td>  
+  <td>Incrementa el inventario del personaje</td>
+ </tr>
+ <tr>
+  <td>Caja de Vida</td>
+  <td>El personaje que lo adquiere gana un porcentaje vida </td>
+  <td>25%-50%</td>
+ </tr>
 
-f
+</table>                   
+ 
 
-ds
+2) Cajas trampa: 
+   Las trampas conforman una de las herramientas del Jugador para hacer eliminar al enemigo. Consumen
+   parte de los recursos del personaje y pueden ser útil para impedir el avance del enemigo o para
+   infligirle daño si se este se topa con una. Son elementos estáticos que se encontraran aleatoriamente en el escenario y 
+   son los siguientes:
 
-fsd
-
-
-
-fs
-
-ds
-
-sd
-dsf
-
-
-ds
-fds
-f
-sd
-f
-sd
-
-
-
-dsf
-## Primer apartado<a name="id1"></a>
-Texto del primer apartado
+ <table>
+<tr>
+  <td><b>Trampa</b></td>
+  <td><b>Descripción<b></td>
+  <td><b>Daño<b></td>
+</tr>
+<tr>
+  <td>Bomba</td>  
+  <td>Sólo de un tipo- Muere el personaje que lo toca </td>  
+  <td></td>
+</tr>
+<tr>
+  <td>Perder Vida</td>
+  <td>El personaje que lo adquiere pierde un porcentaje de  vida </td>
+  <td>(..)%</td>
+</tr>
+<tr>
+  <td>Perder turno</td>
+  <td>El personaje que lo adquiere no muere pero pierde su turno </td>
+  <td> </td>
+</tr>
+<tr>
+  <td>Perder estamina</td>
+  <td>El personaje pierde una cantidad de su estamina </td>
+  <td>25</td>
+</tr>
+</table>      
