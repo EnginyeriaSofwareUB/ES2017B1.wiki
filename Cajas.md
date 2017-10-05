@@ -13,9 +13,9 @@ Aparacerán ubicadas aleatoriamente a lo largo de la  partida y éstas pueden se
 
  <table>
 <tr>
-  <td>**Trampa**</td>
-  <td>**Descripción**</td>
-  <td>**Daño**</td>
+  <td><b>Trampa</b></td>
+  <td><b>Descripción<b></td>
+  <td><b>Daño<b></td>
 </tr>
 <tr>
   <td>Bomba</td>  
