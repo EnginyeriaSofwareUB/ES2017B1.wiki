@@ -5,19 +5,19 @@ Habrá tres roles:
 
 <table>
  <tr>
-  <td><b>Bonificación</b></td>
-  <td><b>Descripción<b></td>
-  <td><b>Ganancia<b></td>
+  <td><b>Rol</b></td>
+  <td><b>Ventaja<b></td>
+  <td><b>Desventaja<b></td>
  </tr>
  <tr>
-  <td>Arma</td>  
-  <td>Objeto para atacar al enemigo</td>  
-  <td>incrementa el inventario</td>
+  <td>Destructor</td>  
+  <td>Ataque especial provoca el doble de daño </td>  
+  <td>Consume más estamina</td>
  </tr>
  <tr>
-  <td>Caja de Vida</td>
-  <td>El personaje que lo adquiere gana una vida </td>
-  <td>1</td>
+  <td>Ágil</td>
+  <td>Consume menos estamina</td>
+  <td></td>
  </tr>
  <tr>
   <td>Caja de Estamina</td>
