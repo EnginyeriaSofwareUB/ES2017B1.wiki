@@ -18,7 +18,7 @@ Tendrá una barra de vida y de estamina limitada, que irá aumentado o disminuye
 -En caso de la barra de vida irá disminuyendo según el daño recibido y podrá aumentar según los objetos que recoja durante la partida.
 - En caso de la barra de estamina disminuirá por la acciones que realice.
 
-## Animales<a name="id3"></a>
+## Animales <a name="id3"></a>
 
 Tendremos 3 animales, que podran realizar las 3 acciones básicas de un personaje.
 Los animales són:
