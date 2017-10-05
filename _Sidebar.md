@@ -2,7 +2,7 @@
 * [[Introducción]]
 * [[Mapas]]
 * [[Personajes]]
-  * [[Animales]]
+  * [Animales](#id3)
   * [[Cazadores]]
   * [[Roles]]
 * [[Objetos]]
