@@ -1,4 +1,4 @@
-Aparacerán ubicadas aleatoriamente a lo largo de la  partida, y éstas pueden ser de 2 tipos:
+Aparacerán ubicadas aleatoriamente en el escenario a lo largo de la  partida, y éstas pueden ser de 2 tipos:
 
 1) Cajas Bonificaciones: Son cajas que benefician al jugador para lograr su objetivo y son las siguientes:
 
