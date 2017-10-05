@@ -2,7 +2,13 @@ Es un humano iniciado en un lugar aleatorio del escenario cuyo objetivo es cazar
 <table>
 <tr>
   <td> ss</td>
+  <td> ss</td>
 </tr>
+<tr>
+  <td> ss</td>
+  <td> ss</td>
+</tr>
+
 </table>
 Vida inicial: 100 (se restaura durante el juego)
 Estamina inicial: 100 (se restaura durante el juego)
