@@ -5,7 +5,7 @@ El objetivo del juego consiste en eliminar a todos los personajes del equipo con
 El juego se iniciará en un mapa con una temática concreta (elegida por los jugadores antes de empezar la partida).
 Una vez el mapa se ha cargado, se elegirá aleatoriamente el equipo que iniciará el ataque. Cada personaje estará ubicado de manera aleatoria en el mapa.
 
-Cada personaje tendrá inicialmente 2 objetos en su inventario y a lo largo de la partida lo podrá ir rellenando hasta un límite. También dispondrá de una barra de vida y estamina limitada.
+Cada personaje tendrá inicialmente 2 objetos(1 arma y 1 ataque especial) en su inventario y a lo largo de la partida lo podrá ir rellenando hasta un límite. También dispondrá de una barra de vida y estamina limitada.
 
 Una vez empieza la partida habrá un orden de secuencia de personajes que se elige aleatoriamente y en las rondas posteriores este orden se mantiene, seguidamente los personajes intentaran cumplir su objetivo. Durante el transcurso del juego puede aparecer objetos que beneficiaran o perjudicaran al personaje.
 
