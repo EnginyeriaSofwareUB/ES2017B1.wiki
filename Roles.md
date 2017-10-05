@@ -16,21 +16,13 @@ Habrá tres roles:
  </tr>
  <tr>
   <td>Ágil</td>
-  <td>Consume menos estamina</td>
-  <td></td>
+  <td>Consume menos estamina (más movilidad en el escenario) </td>
+  <td>(...???el rol solo afecta en las habilidades especiales o en su personaje general?)</td>
  </tr>
  <tr>
-  <td>Caja de Estamina</td>
-  <td>El personaje que lo adquiere gana estamina </td>
-  <td>25</td>
+  <td>Preciso</td>
+  <td>Su próximo ataque es crítico(...?tenemos ataques criticos ?si no es así que otro rol pensamos?) </td>
+  <td> </td>
  </tr>
 </table>         
 
-==Destructor==
-(...)
-
-==Ágil==
-(...)
-
-==Preciso==
-(...)
