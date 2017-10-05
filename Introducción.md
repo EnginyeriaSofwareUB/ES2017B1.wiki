@@ -15,7 +15,14 @@ El juego finalizará cuando un equipo logre eliminar al equipo contrario o cuand
 
 - Tendremos una modalidad de juego ( 3 contra 3).
 - Se implementará un escenario.
-- Cada escenario tendrá trampas asociadas y personajes asociados.
+- Cada escenario tendrá una temática y personajes asociados.
+- Cada escenario tiene trampas y objetos aleatorios a lo largo de la partida.
 - Cada equipo tendrá 3 personajes.
 - Cada personaje tendrá 1 rol especifico.
+- (...?hablar cuantas armas vamos a crear??)
+
+## Objetivos futuros:
+- Implementar más escenarios y más personajes asociados a cada escenario.
+- Implementar otro modo de juego.
+
  
