@@ -2,20 +2,20 @@ Es un humano iniciado en un lugar aleatorio del escenario cuyo objetivo es cazar
 <table>
 <tr>
   <td> Vida inicial:</td>
-  <td> ss</td>
+  <td> 5 (se restaura durante el juego)</td>
 </tr>
 <tr>
-  <td> 100 (se restaura durante el juego)</td>
-  <td> ss</td>
+  <td>Estamina inicial: </td>
+  <td>  100 (se restaura durante el juego)</td>
 </tr>
 <tr>
-  <td> ss</td>
-  <td> ss</td>
+  <td>Velocidad:</td>
+  <td> 20</td>
 </tr>
 
 </table>
  
-Estamina inicial: 100 (se restaura durante el juego)
-Experiencia inicial: 0
-Velocidad: 20
+
+
+ 
 
