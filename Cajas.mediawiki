@@ -25,8 +25,7 @@ Aparacerán ubicadas aleatoriamente a lo largo de la  partida y éstas pueden se
 </tr>
 <tr>
   <td>Bomba</td>  
-  <td> <Sólo de un tipo- destructiva </td>
-  <td>Muere el personaje que lo toca </td>
+  <td>Sólo de un tipo- Muere el personaje que lo toca </td>  
   <td></td>
 </tr>
 <tr>
@@ -35,19 +34,15 @@ Aparacerán ubicadas aleatoriamente a lo largo de la  partida y éstas pueden se
   <td>1</td>
 </tr>
 <tr>
+  <td>Perder turno</td>
+  <td>El personaje que lo adquiere no muere pero pierde su turno </td>
+  <td> </td>
+</tr>
+<tr>
   <td>Perder estamina</td>
   <td>El personaje pierde una cantidad de su estamina </td>
   <td>25</td>
 </tr>
-</table>
-
-                                                                                                        
+</table>                                                                                                      
       
                                                  
-
-                                           1
-
-    Perder Turno      El personaje que lo adquiere pierde un turno
-
-   Perder estamina    El personaje pierde una cantidad de su estamina                            25
-     
