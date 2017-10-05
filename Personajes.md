@@ -26,6 +26,24 @@ Los animales són:
 * Serpiente
 * Cocodrilo
 
-===Mono===
+### Mono
 
 (...)
+
+## Cazadores <a name="id4"></a>
+Es un humano iniciado en un lugar aleatorio del escenario cuyo objetivo es cazar al animal del equipo contrario. Personaje es un varón adulto. Su apariencia es muy sencilla, no lleva ropas de lujo ni adornos. Va armado con un pistola de iniciado.
+
+<table>
+<tr>
+  <td> Vida inicial</td>
+  <td> 100 </td>
+</tr>
+<tr>
+  <td>Estamina inicial: </td>
+  <td>  100 (se restaura cada turno)</td>
+</tr>
+<tr>
+  <td>Velocidad:</td>
+  <td> 20</td>
+</tr>
+</table>
