@@ -3,7 +3,7 @@ Es un humano iniciado en un lugar aleatorio del escenario cuyo objetivo es cazar
 <table>
 <tr>
   <td> Vida inicial</td>
-  <td> 5 (se restaura durante el juego)</td>
+  <td> 100 </td>
 </tr>
 <tr>
   <td>Estamina inicial: </td>
