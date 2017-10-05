@@ -41,8 +41,8 @@ Aparacerán ubicadas aleatoriamente en el escenario a lo largo de la  partida, y
 </tr>
 <tr>
   <td>Perder Vida</td>
-  <td>El personaje que lo adquiere pierde una vida </td>
-  <td>1</td>
+  <td>El personaje que lo adquiere pierde un porcentaje de  vida </td>
+  <td>(..)%</td>
 </tr>
 <tr>
   <td>Perder turno</td>
