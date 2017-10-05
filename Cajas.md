@@ -10,18 +10,18 @@ Aparacerán ubicadas aleatoriamente a lo largo de la  partida, y éstas pueden s
 </tr>
 <tr>
   <td>Arma</td>  
-  <td>Sólo de un tipo- Muere el personaje que lo toca </td>  
-  <td></td>
+  <td>Objeto para atacar al enemigo</td>  
+  <td>incrementa el inventario</td>
 </tr>
 <tr>
-  <td>Perder Vida</td>
+  <td>Caja de Vida</td>
   <td>El personaje que lo adquiere pierde una vida </td>
   <td>1</td>
 </tr>
 <tr>
-  <td>Perder turno</td>
-  <td>El personaje que lo adquiere no muere pero pierde su turno </td>
-  <td> </td>
+  <td>Caja de Estamina</td>
+  <td>El personaje que lo adquiere gana estamina </td>
+  <td>25</td>
 </tr>
 <tr>
   <td>Perder estamina</td>
