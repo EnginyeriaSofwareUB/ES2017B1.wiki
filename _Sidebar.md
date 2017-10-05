@@ -6,6 +6,6 @@
   * [[Cazadores]]
   * [[Roles]]
 * [[Objetos]]
-  * [Armas](#id1)
+  * [[Armas]]
   * [[Cajas]]
 * [[Jugabilidad]]
