@@ -1,4 +1,4 @@
-**Juego**
+**Sly Hunting**
 * [[Introducción]]
 * [[Mapas]]
 * [[Personajes]]
