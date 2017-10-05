@@ -1,14 +1,13 @@
 El objetivo principal es eliminar a todos los personajes del equipo contrario . Para ello nos valdremos de los siguientes
 elementos:
 
-**Movilidad:** Controlamos un personaje. Nos desplazaremos por el escenario atendiendo los focos de peligro que consideremos oportunos.
+**Movilidad:** Controlamos un personaje. Nos desplazaremos por el escenario  teniendo en cuenta los 3 tipos de acciones básicas (Caminar,Saltar y Atacar).
 
-**Trampas y obstáculos:** Podemos dirigir al personaje a un punto del nivel y colocar una trampa u
-obstáculo si tenemos sucientes recursos. Esto eliminará o ralentizará al  enemigo.
+**Trampas:** Aparecerán aleatoriamente en el escenario.
 
 **Ataques:** El combate directo utilizando las armas.
 
-**Puntos fuertes y débiles:** Cada enemigo tendrá puntos fuertes y débiles. La mejor forma de hacerles
+**Puntos fuertes y débiles:** Cada rol tendrá puntos fuertes y débiles La mejor forma de hacerles
 frente es utilizar la herramienta adecuada en cada momento.
 
 **Mejoras:** El Jugador podrá recibir bonificaciones durante el juego para que sienta que progresa en el
