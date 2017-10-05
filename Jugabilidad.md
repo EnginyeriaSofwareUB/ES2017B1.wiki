@@ -15,9 +15,7 @@ frente es utilizar la herramienta adecuada en cada momento.
 juego. Tendremos habilidades desbloqueables.
 
 
-**Habilidades** El personaje debe acudir al foco de acción que considere oportuno para utilizar
-ataques directos que dañará al enemigo. Existirán varios tipos de roles  cuya efectividad
-dependerá de las características del enemigo.
+**Habilidades** Cada personaje dispone de una habilidad especial dependiendo del tipo de rol , ésta habilidad tendrá un coste mayor o menor de estamina.
 
 **Recursos limitados:** El Jugador no podrá dedicarse a atacar  y colocar trampas sin llevar una táctica
 concreta. El personaje cuenta con un barra de vida limitada y una barra de estamina limitada  y debe
