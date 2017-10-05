@@ -7,7 +7,7 @@ Es un humano iniciado en un lugar aleatorio del escenario cuyo objetivo es cazar
 </tr>
 <tr>
   <td>Estamina inicial: </td>
-  <td>  100 (se restaura durante el juego)</td>
+  <td>  100 (se restaura cada turno)</td>
 </tr>
 <tr>
   <td>Velocidad:</td>
