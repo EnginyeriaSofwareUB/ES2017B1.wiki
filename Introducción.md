@@ -11,4 +11,11 @@ Una vez empieza la partida habrá un orden de secuencia de personajes que se eli
 
 El juego finalizará cuando un equipo logre eliminar al equipo contrario o cuando uno de los jugadores se retire del juego (pierde).
 
+##Objetivos de Grupo:
 
+- Tendremos una modalidad de juego ( 3 contra 3).
+- Se implementará un escenario.
+- Cada escenario tendrá trampas asociadas y personajes asociados.
+- Cada equipo tendrá 3 personajes.
+- Cada personaje tendrá 1 rol especifico.
+ 
