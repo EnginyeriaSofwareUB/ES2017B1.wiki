@@ -1,5 +1,5 @@
 Es un humano iniciado en un lugar aleatorio del escenario cuyo objetivo es cazar al animal del equipo contrario. Personaje es un varón adulto. Su apariencia es muy sencilla, no lleva ropas de lujo ni adornos. Va armado con un pistola de iniciado.
-<table border=1>
+<table>
 <tbody>
 <tr>
   <td> Vida inicial</td>
