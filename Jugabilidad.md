@@ -11,8 +11,7 @@ elementos:
 frente es utilizar la herramienta adecuada en cada momento.
 
 **Mejoras:** El Jugador podrá recibir bonificaciones durante el juego para que sienta que progresa en el
-juego. Tendremos habilidades desbloqueables.
-
+juego. 
 
 **Habilidades** Cada personaje dispone de una habilidad especial dependiendo del tipo de rol , ésta habilidad tendrá un coste mayor o menor de estamina.
 
