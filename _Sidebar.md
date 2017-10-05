@@ -3,7 +3,7 @@
 * [[Mapas]]
 * [[Personajes]]
   * [Animales](#id3)
-  * [[Cazadores]]
+  * [Cazadores](#id4)
   * [[Roles]]
 * [[Objetos]]
   * [Armas](#id1)
