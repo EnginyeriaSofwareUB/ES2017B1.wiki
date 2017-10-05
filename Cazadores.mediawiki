@@ -13,5 +13,4 @@ Es un humano iniciado en un lugar aleatorio del escenario cuyo objetivo es cazar
   <td>Velocidad:</td>
   <td> 20</td>
 </tr>
-
 </table>
