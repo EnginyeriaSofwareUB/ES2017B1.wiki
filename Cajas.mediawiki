@@ -3,26 +3,26 @@ Aparacerán ubicadas aleatoriamente a lo largo de la  partida, y éstas pueden s
 1) Cajas Bonificaciones: Son cajas que benefician al jugador para lograr su objetivo y son las siguientes:
 
 <table>
-<tr>
+ <tr>
   <td><b>Bonificación</b></td>
   <td><b>Descripción<b></td>
   <td><b>Ganancia<b></td>
-</tr>
-<tr>
+ </tr>
+ <tr>
   <td>Arma</td>  
   <td>Objeto para atacar al enemigo</td>  
   <td>incrementa el inventario</td>
-</tr>
-<tr>
+ </tr>
+ <tr>
   <td>Caja de Vida</td>
   <td>El personaje que lo adquiere gana una vida </td>
   <td>1</td>
-</tr>
-<tr>
+ </tr>
+ <tr>
   <td>Caja de Estamina</td>
   <td>El personaje que lo adquiere gana estamina </td>
   <td>25</td>
-</tr>
+ </tr>
 </table>                   
  
 
