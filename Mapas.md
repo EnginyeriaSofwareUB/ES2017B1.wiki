@@ -4,7 +4,7 @@ El mapa tendrá una temática (Bosque), donde se realizará la lucha de los pers
 
 Irán apareciendo objetos ubicados aleatoriamente y el jugador tendrá la decisión de coger el objeto o no.
 
-El mapa tendrá una serie de trampas que dificultarán el objetivo de cada personaje.
+El mapa tendrá una serie de trampas ubicados aleatoriamente que dificultarán el objetivo de cada personaje.
 
 Dispondrá de zonas(agua, agujero negro) de muerte segura siempre  cuando el personaje pase por esta zona.
 
