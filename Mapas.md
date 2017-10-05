@@ -12,4 +12,5 @@ Existe la posibilidad de destruir el terreno cuando un jugador coja la caja tram
 
 Cuando se llegue al final del mapa habrá una pared que no podrá atravezar y tendrá que retroceder.
 
-![](<a href="https://ibb.co/fQwGow"><img src="https://preview.ibb.co/mTaWMG/storyboard.jpg" alt="storyboard" border="0"></a>)
+Idea de mapa:
+(<a href="https://ibb.co/fQwGow"><img src="https://preview.ibb.co/mTaWMG/storyboard.jpg" alt="storyboard" border="0"></a>)
