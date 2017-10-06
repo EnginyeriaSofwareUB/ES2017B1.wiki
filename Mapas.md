@@ -10,7 +10,7 @@ Dispondrá de zonas(agua, agujero negro) de muerte segura siempre  cuando el per
 
 Existe la posibilidad de destruir el terreno cuando un jugador coja la caja trampa(bomba)(..? lo puedes hacer con tus propias armas o con objetos especificos???).
 
-Cuando se llegue al final del mapa habrá una pared que no podrá atravezar y tendrá que retroceder.
+Cuando se llegue al final del mapa habrá una pared que no podrá atravesar y tendrá que retroceder.
 
 Idea de mapa:
 <a href="https://ibb.co/fQwGow"><img src="https://preview.ibb.co/mTaWMG/storyboard.jpg" alt="storyboard" border="0"></a>
