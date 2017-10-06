@@ -3,4 +3,7 @@ Los animales són:
 * Mono
 * Serpiente
 * Cocodrilo
+
 ## Mono
+
+<img src="https://imgur.com/a/jvwYu" alt="hunter" border="0">
