@@ -12,7 +12,7 @@ Habrá tres roles:
  <tr>
   <td>Destructor</td>  
   <td>Ataque especial provoca el doble de daño </td>  
-  <td>Consume más estamina</td>
+  <td>Consume más estamina cuando hace un ataque</td>
  </tr>
  <tr>
   <td>Ágil</td>
