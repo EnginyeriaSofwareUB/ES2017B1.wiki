@@ -36,7 +36,8 @@ Aparacerán ubicadas aleatoriamente en el escenario a lo largo de la  partida, y
 </tr>
 <tr>
   <td>Bomba</td>  
-  <td>Sólo de un tipo- Muere el personaje que lo toca </td>  
+  <td>Al abrir la caja hay una cuenta atras. Si el personaje no se mueve muere. Si puede alejarse antes de explotar,
+ tiene un daño limitado</td>  
   <td></td>
 </tr>
 <tr>
