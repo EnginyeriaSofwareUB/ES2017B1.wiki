@@ -6,4 +6,4 @@ Los animales són:
 
 ## Mono
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/jvwYu"><a href="//imgur.com/jvwYu"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+<img src="https://preview.ibb.co/kEaKAb/monkey_iloveimg_compressed.png" alt="monkey_iloveimg_compressed" border="0">
