@@ -5,4 +5,4 @@ Los animales són:
 * Cocodrilo
 ## Mono
 
-![](https://ibb.co/mfwsBG)
+<a href="https://ibb.co/mfwsBG"><img src="https://preview.ibb.co/nCWQWG/hunter.png" alt="hunter" border="0"></a>
