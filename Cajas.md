@@ -16,7 +16,12 @@ Aparacerán ubicadas aleatoriamente en el escenario a lo largo de la  partida, y
  <tr>
   <td>Caja de Vida</td>
   <td>El personaje que lo adquiere gana un porcentaje vida </td>
-  <td>25%-50%</td>
+  <td>%</td>
+ </tr>
+ <tr>
+  <td>Caja de estamina</td>
+  <td>El personaje que lo adquiere gana un porcentaje estamina </td>
+  <td>%</td>
  </tr>
 
 </table>                   
