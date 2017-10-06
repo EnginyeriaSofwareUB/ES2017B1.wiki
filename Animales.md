@@ -6,4 +6,4 @@ Los animales són:
 
 ## Mono
 
-<img src="https://imgur.com/a/jvwYu" alt="hunter" border="0">
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/jvwYu"><a href="//imgur.com/jvwYu"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
