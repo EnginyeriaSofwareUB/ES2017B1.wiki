@@ -15,4 +15,4 @@ Es un humano iniciado en un lugar aleatorio del escenario cuyo objetivo es cazar
 </tr>
 </table>
 
-<a <img src="https://preview.ibb.co/nCWQWG/hunter.png" alt="hunter" border="0"></a>
+<img src="https://preview.ibb.co/nCWQWG/hunter.png" alt="hunter" border="0">
