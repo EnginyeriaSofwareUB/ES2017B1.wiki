@@ -3,7 +3,6 @@ Los animales són:
 * Mono
 * Serpiente
 * Cocodrilo
-
-===Mono===
+## Mono
 
 ![](https://ibb.co/mfwsBG)
