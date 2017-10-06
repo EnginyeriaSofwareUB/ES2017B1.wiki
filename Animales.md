@@ -6,4 +6,4 @@ Los animales són:
 
 ===Mono===
 
-![](https://imgur.com/a/2qRFv)
+![](https://ibb.co/mfwsBG)
