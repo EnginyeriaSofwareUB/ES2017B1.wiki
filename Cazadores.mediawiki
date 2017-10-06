@@ -14,3 +14,5 @@ Es un humano iniciado en un lugar aleatorio del escenario cuyo objetivo es cazar
   <td> 20</td>
 </tr>
 </table>
+
+<a href="https://ibb.co/mfwsBG"><img src="https://preview.ibb.co/nCWQWG/hunter.png" alt="hunter" border="0"></a>
