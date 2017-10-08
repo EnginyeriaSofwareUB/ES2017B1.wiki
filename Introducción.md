@@ -1,4 +1,4 @@
-El juego "Sly hunting"  es un videojuego para PC que consiste en la lucha de 2 equipos (animales y cazadores) formados por 3 personajes cada uno. 
+El juego "Sly hunting" es un videojuego para PC por turnosdonde dos equipos se confrontan para ganar. 
 
 El objetivo del juego consiste en eliminar a todos los personajes del equipo contrario. 
 
@@ -11,11 +11,15 @@ Una vez empieza la partida habrá un orden de secuencia de personajes que se eli
 
 El juego finalizará cuando un equipo logre eliminar al equipo contrario o cuando uno de los jugadores se retire del juego (pierde).
 
-## Objetivos de Grupo:
+## Características:
 
 - Tendremos una modalidad de juego ( 3 contra 3 o 6 contra 6).
 - Se implementarán dos escenario.
 - Cada escenario tendrá una temática y personajes asociados.
 - Cada escenario tiene cajas que contendrán bonificaciones o trampas. 
-- Cada equipo tendrá 3 personajes.
 - Cada personaje tendrá 1 rol especifico.
+
+## Motivación:
+
+Hemos pensado que seguir el formato Worms era lo más adecuado para los requerimientos del proyecto que se plantea. De todas formas creemos que había que añadirle jugabilidad y un relato en positivo que transmita un mensaje claro. Hemos decidido que trate sobre la caza indiscriminada y sus perjuicios para los ecosistemas donde actúan. Queremos que el cliente que vaya a jugar a nuestro juego sea consciente de que implica la caza furtiva y sus consecuencias, la mayoría de veces terribles para los animales y su entorno, pero en nuestro juego también para los cazadores, que no se esperan unos animales tan guerreros. 
+Hemos añadido diversos elementos que dan juego y añaden azar pero también estrategia. A lo largo de de la wiki vamos a ir desarrollando el contenido. 
