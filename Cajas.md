@@ -6,31 +6,25 @@ Aparacerán ubicadas aleatoriamente en el escenario a lo largo de la  partida, y
  <tr>
   <td><b>Bonificación</b></td>
   <td><b>Descripción<b></td>
-  <td><b>Ganancia<b></td>
  </tr>
  <tr>
   <td>Arma</td>  
   <td>Objeto para atacar al enemigo</td>  
-  <td>Incrementa el inventario del personaje</td>
  </tr>
  <tr>
   <td>Recompensa de Vida</td>
   <td>El personaje que lo adquiere gana un porcentaje vida </td>
-  <td>%</td>
  </tr>
  <tr>
   <td>Recompensa de estamina</td>
   <td>El personaje que lo adquiere gana un porcentaje estamina </td>
-  <td>%</td>
  </tr>
   <td>Caja de Vida</td>
   <td>El personaje que lo adquiere gana un porcentaje vida </td>
-  <td>%</td>
  </tr>
  <tr>
   <td>Recompensa de tiempo</td>
   <td>Se suma un tiempo extra al turno</td>
-  <td>%</td>
  </tr>
 </table>                   
  
