@@ -13,15 +13,9 @@ El juego finalizará cuando un equipo logre eliminar al equipo contrario o cuand
 
 ## Objetivos de Grupo:
 
-- Tendremos una modalidad de juego ( 3 contra 3).
-- Se implementará un escenario.
+- Tendremos una modalidad de juego ( 3 contra 3 o 6 contra 6).
+- Se implementarán dos escenario.
 - Cada escenario tendrá una temática y personajes asociados.
-- Cada escenario tiene trampas y objetos aleatorios a lo largo de la partida.
+- Cada escenario tiene cajas que contendrán bonificaciones o trampas. 
 - Cada equipo tendrá 3 personajes.
 - Cada personaje tendrá 1 rol especifico.
-- (...?hablar cuantas armas vamos a crear??)
-
-## Objetivos futuros:
-- Implementar más escenarios y más personajes asociados a cada escenario.
-- Implementar otro modo de juego.
-
