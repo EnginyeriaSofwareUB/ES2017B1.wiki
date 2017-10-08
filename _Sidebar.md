@@ -4,6 +4,7 @@
 * [[Personajes]]
   * [[Roles]]
   * [[Turnos-y-ataques]]
+  * [[Indicadores]]
 * [[Objetos]]
   * [[Armas]]
   * [[Cajas]]
