@@ -1,16 +1,14 @@
-El juego tendrá 1 Mapa.
+El juego tendrá dos mapas, cada uno representará una temática concreta. El primero que vamos a hacer va a ser el bosque. 
 
-El mapa tendrá una temática (Bosque), donde se realizará la lucha de los personajes de cada equipo.
+Sobre este escenario se producirá el enfrentamiento entre los dos equipos. Los personajes de cada equipo se van a distribuir aleatoriamente sobre el terreno disponible. También al azar, se escogerá un personaje de uno de los equipos para que inicie el turno. 
 
-Irán apareciendo objetos ubicados aleatoriamente y el jugador tendrá la decisión de coger el objeto o no.
+A su vez irán apareciendo cajas sobre el terreno que el jugador podrá abrir o no. En el apartado de objetos vamos a explicarlo en detalle, pero habrá cajas con recompensas positivas y otras con trampas.
 
-El mapa tendrá una serie de trampas ubicados aleatoriamente que dificultarán el objetivo de cada personaje.
+Dispondrá de zonas de muerte segura siempre que el personaje entre en contacto directo. Estas zonas serán zonas de agua o de barranco. 
 
-Dispondrá de zonas(agua, agujero negro) de muerte segura siempre  cuando el personaje pase por esta zona.
+El terreno va a ir deteriorándose. Los ataques de los jugadores y la trampas de las cajas también afectan al terreno. Así, por ejemplo, un disparo sobre un árbol hace que este se caiga, o una bomba destruye parte del suelo.
 
-Existe la posibilidad de destruir el terreno cuando un jugador coja la caja trampa(bomba)(..? lo puedes hacer con tus propias armas o con objetos especificos???).
-
-Cuando se llegue al final del mapa habrá una pared que no podrá atravesar y tendrá que retroceder.
+El escenario es cerrado, y al llegar a su extremo este termina y el personaje debe dar la vuelta para seguir moviéndose. 
 
 Idea de mapa:
 <a href="https://ibb.co/fQwGow"><img src="https://preview.ibb.co/mTaWMG/storyboard.jpg" alt="storyboard" border="0"></a>
