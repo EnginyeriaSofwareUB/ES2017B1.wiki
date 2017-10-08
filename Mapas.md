@@ -4,7 +4,7 @@ Sobre este escenario se producirá el enfrentamiento entre los dos equipos. Los 
 
 A su vez irán apareciendo cajas sobre el terreno que el jugador podrá abrir o no. En el apartado de objetos vamos a explicarlo en detalle, pero habrá cajas con recompensas positivas y otras con trampas.
 
-Dispondrá de zonas de muerte segura siempre que el personaje entre en contacto directo. Estas zonas serán zonas de agua o de barranco. 
+Dispondrá de zonas de muerte segura siempre que el personaje entre en contacto directo. Este caso se corresponde con precipicios o agujeros que puedan generarse en el mapa. 
 
 El terreno va a ir deteriorándose. Los ataques de los jugadores y la trampas de las cajas también afectan al terreno. Así, por ejemplo, un disparo sobre un árbol hace que este se caiga, o una bomba destruye parte del suelo.
 
