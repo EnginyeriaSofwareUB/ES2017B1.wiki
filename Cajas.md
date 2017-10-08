@@ -1,6 +1,6 @@
-Aparacerán ubicadas aleatoriamente en el escenario a lo largo de la  partida, y éstas pueden ser de 2 tipos:
+Aparecerán ubicadas aleatoriamente en el escenario a lo largo de la  partida, y éstas pueden contener recompensas o trampas.
 
-1) Cajas Bonificaciones: Son cajas que benefician al jugador para lograr su objetivo y son las siguientes:
+1) Recompensas: estos objetos benefician al jugador para lograr su objetivo. Tenemos los siguientes:
 
 <table>
  <tr>
@@ -29,38 +29,29 @@ Aparacerán ubicadas aleatoriamente en el escenario a lo largo de la  partida, y
 </table>                   
  
 
-2) Cajas trampa: 
-   Las trampas conforman una de las herramientas del Jugador para hacer eliminar al enemigo. Consumen
-   parte de los recursos del personaje y pueden ser útil para impedir el avance del enemigo o para
-   infligirle daño si se este se topa con una. Son elementos estáticos que se encontraran aleatoriamente en el escenario y 
-   son los siguientes:
+2) Trampas: 
+   Estos objetos causan un daño a quien las abre o quien pueda estar cerca.
 
  <table>
 <tr>
   <td><b>Trampa</b></td>
   <td><b>Descripción<b></td>
-  <td><b>Daño<b></td>
 </tr>
 <tr>
   <td>Bomba</td>  
-  <td>Al abrir la caja hay una cuenta atras. Si el personaje no se mueve muere. Si puede alejarse antes de explotar,
- tiene un daño limitado</td>  
-  <td></td>
+  <td>Al abrir la caja hay una cuenta atrás. Si el personaje no se mueve muere por el impacto directo. Si puede alejarse antes de explotar, tiene un daño limitado</td>  
 </tr>
 <tr>
   <td>Perder Vida</td>
   <td>El personaje que lo adquiere pierde un porcentaje de  vida </td>
-  <td>(..)%</td>
 </tr>
 <tr>
   <td>Perder turno</td>
   <td>El personaje que lo adquiere no muere pero pierde su turno </td>
-  <td> </td>
 </tr>
 <tr>
   <td>Perder estamina</td>
   <td>El personaje pierde una cantidad de su estamina </td>
-  <td>25</td>
 </tr>
 </table>                                                                                                      
       
