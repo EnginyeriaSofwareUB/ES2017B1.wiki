@@ -1,9 +1,9 @@
 Vamos a tener siempre dos equipos, uno formado por animales y otro por cazadores. Tanto los cazadores como los animales tendrán 3 tipos de acciones básicas y roles bien definidos.
 
 Tendremos tres animales:
-*Mono
-*Serpiente
-*Cocodrilo
+* Mono
+* Serpiente
+* Cocodrilo
 En para los cazadores estos se diferenciarán con detalles de color que los identifiquen.
 
 Las acciones básicas serán:
