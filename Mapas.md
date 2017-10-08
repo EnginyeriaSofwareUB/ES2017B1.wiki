@@ -10,5 +10,7 @@ El terreno va a ir deteriorándose. Los ataques de los jugadores y la trampas de
 
 El escenario es cerrado, y al llegar a su extremo este termina y el personaje debe dar la vuelta para seguir moviéndose. 
 
+El mapa será en dos dimensiones, con grutas, recovecos, y otros elementos propios del escenario.
+
 Idea de mapa:
 <a href="https://ibb.co/fQwGow"><img src="https://preview.ibb.co/mTaWMG/storyboard.jpg" alt="storyboard" border="0"></a>
