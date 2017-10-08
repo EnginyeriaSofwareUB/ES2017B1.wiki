@@ -2,8 +2,6 @@
 * [[Introducción]]
 * [[Mapas]]
 * [[Personajes]]
-  * [[Animales]]
-  * [[Cazadores]]
   * [[Roles]]
 * [[Objetos]]
   * [[Armas]]
