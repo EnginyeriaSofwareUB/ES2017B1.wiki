@@ -1,13 +1,10 @@
-Habrá tres roles:
-* Destructor
-* Ágil
-* Preciso
+Los roles proporcionan ataques especiales que tienen habilidades extraordinarias. Por otro lado también tienen sus limitaciones. La tabla siguiente muestra los roles posibles:
 
 <table>
  <tr>
   <td><b>Rol</b></td>
   <td><b>Ventaja<b></td>
-  <td><b>Desventaja<b></td>
+  <td><b>Limitaciones<b></td>
  </tr>
  <tr>
   <td>Destructor</td>  
@@ -16,13 +13,14 @@ Habrá tres roles:
  </tr>
  <tr>
   <td>Ágil</td>
-  <td>Consume menos estamina (más movilidad en el escenario) </td>
-  <td>(...???el rol solo afecta en las habilidades especiales o en su personaje general?)</td>
+  <td>Puede hacer desplazamientos rápidos a través del tablero</td>
+  <td>Consume muy poca estamina</td>
  </tr>
  <tr>
   <td>Preciso</td>
-  <td>Su próximo ataque es crítico(...?tenemos ataques criticos ?si no es así que otro rol pensamos?) </td>
-  <td> </td>
+  <td>Permite ataques con mayor precisión al disponer de una traza de trayectoria parcial</td>
+  <td>Sólo puede hacer un ataque en este modo</td>
  </tr>
 </table>         
 
+El ataque especial de cada rol no puede usarse en todos los turnos. Cada tres turnos podrás usarse, y después tardará tres turnos más en volver a estar disponible. 
