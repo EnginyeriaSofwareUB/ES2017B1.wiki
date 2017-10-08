@@ -23,4 +23,4 @@ Los roles proporcionan ataques especiales que tienen habilidades extraordinarias
  </tr>
 </table>         
 
-El ataque especial de cada rol no puede usarse en todos los turnos. Cada tres turnos podrás usarse, y después tardará tres turnos más en volver a estar disponible. 
+El ataque especial de cada rol no puede usarse en todos los turnos. Cada tres turnos podrá usarse, y después tardará tres turnos más en volver a estar disponible. 
