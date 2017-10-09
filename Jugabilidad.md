@@ -1,19 +1,19 @@
 # Pantallas:
 
-* Panatlla inicio:
-    <p>Jugar</p>
-<p>
-        * Escoger escenario</br>
-        * Escoger equipo (animales/cazadores)</br>
-        * Múltiplos. Máximo 6 personajes por equipo (2 trios max [x3, x6]) </br>
-</p>
-    <p>Salir</p>
-    <p>Ajustes</p>
-<p>
-        *Sonido FX  [ON/OFF]</br>
-        *Música [ON/OFF]</br>
-        *Pantalla completa y otras dimensiones</br>
-</p>
+* Panatlla inicio:  
+    Jugar
+
+        * Escoger escenario  
+        * Escoger equipo (animales/cazadores)  
+        * Múltiplos. Máximo 6 personajes por equipo (2 trios max [x3, x6])  
+
+    Salir  
+    Ajustes  
+
+        *Sonido FX  [ON/OFF]   
+        *Música [ON/OFF]   
+        *Pantalla completa y otras dimensiones  
+
 
 # Controles
 * Movimineto: derecha [flecha derecha], izquierda  [flecha izquierda], salto [barra espaciadora]
