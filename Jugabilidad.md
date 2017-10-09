@@ -1,24 +1,19 @@
-El objetivo principal es eliminar a todos los personajes del equipo contrario . Para ello nos valdremos de los siguientes
-elementos:
+# Pantallas:
 
-**Movilidad:** Controlamos un personaje. Nos desplazaremos por el escenario  teniendo en cuenta los 3 tipos de acciones básicas (Caminar,Saltar y Atacar).
+* Panatlla inicio:
+    *Jugar
+        * Escoger escenario
+        * Escoger equipo (animales/cazadores)
+        * Múltiplos. Máximo 6 personajes por equipo (2 trios max [x3, x6]) 
+    *Salir
+    *Ajustes
+        *Sonido FX  [ON/OFF]
+        *Música [ON/OFF]
+        *Pantalla completa y otras dimensiones
 
-**Trampas:** Aparecerán aleatoriamente en el escenario.
-
-**Ataques:** El combate directo utilizando las armas.
-
-**Puntos fuertes y débiles:** Cada rol tendrá puntos fuertes y débiles La mejor forma de hacerles
-frente es utilizar la herramienta adecuada en cada momento.
-
-**Mejoras:** El Jugador podrá recibir bonificaciones durante el juego para que sienta que progresa en el
-juego. 
-
-**Habilidades** Cada personaje dispone de una habilidad especial dependiendo del tipo de rol , ésta habilidad tendrá un coste mayor o menor de estamina.
-
-**Recursos limitados:** El Jugador no podrá dedicarse a atacar  y colocar trampas sin llevar una táctica
-concreta. El personaje cuenta con un barra de vida limitada y una barra de estamina limitada  y debe
-administrarlo racionalmente. El personaje sólo podrá utilizar un  rol concreto si su  estamina no supera al coste de dicho rol. Como mencionamos antes, ciertas trampas y roles funcionan mejor que otras según el enemigo 
-
-Por ejemplo: (..)
-
-
+# Controles
+* Movimineto: derecha, izquierda, salto [espacio]
+* Modo disparo: (automatico cuando estas parado)
+* Apuntar: arriba y abajo
+* Disparar: enter.
+* Abrir inventario: I (seleccionar con el ratón)
