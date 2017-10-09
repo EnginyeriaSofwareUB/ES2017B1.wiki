@@ -16,8 +16,8 @@
 </p>
 
 # Controles
-* Movimineto: derecha, izquierda, salto [espacio]
-* Modo disparo: (automatico cuando estas parado)
-* Apuntar: arriba y abajo
-* Disparar: enter.
-* Abrir inventario: I (seleccionar con el ratón)
+* Movimineto: derecha [flecha derecha], izquierda  [flecha izquierda], salto [barra espaciadora]
+* Modo disparo: automatico cuando estas parado y mueves las flechas superior e inferior para apuntar
+* Apuntar: arriba [flecha arriba] y abajo [flecha abajo]
+* Disparar: enter
+* Abrir inventario: I [seleccionar arma con el ratón]
