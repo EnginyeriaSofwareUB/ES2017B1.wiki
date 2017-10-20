@@ -10,3 +10,6 @@
   * [[Cajas]]
 * [[Jugabilidad]]
 * [[Scrum]]
+  * [[Retroespectiva]]
+  * [[BurnDownChart]]
+  * [[Sprint Planning]]
