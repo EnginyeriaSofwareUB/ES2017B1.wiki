@@ -15,7 +15,7 @@ Aspectos positivos:
 - Buen ambiente de equipo.
 - Otros compañeros (Cindy y Romario) han trabajado más.
 
-##Cindy:
+## Cindy:
 
 Aspectos Positivos:
 - A pesar de no haber tenido una buena organización hemos terminado el Sprint.
