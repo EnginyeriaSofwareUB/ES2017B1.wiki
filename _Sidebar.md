@@ -10,7 +10,7 @@
   * [[Cajas]]
 * [[Jugabilidad]]
 * [[Scrum]]
-  * [[Retroespectiva]]
+  * [[Retrospectiva]]
     * [[Sprint1]]
     * [[Sprint2]]
     * [[Sprint3]]
