@@ -53,11 +53,5 @@ Aspectos negativos:
 
 ## Pol
 Aspectos positivos:
--
--
--
 
 Aspectos negativos:
--
--
--
