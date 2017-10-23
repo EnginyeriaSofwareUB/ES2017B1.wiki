@@ -1,4 +1,3 @@
-# Sprint 1
 ## Michael
 Aspectos positivos:
 - Ha habido un resultado en el sprint.
