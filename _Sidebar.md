@@ -17,4 +17,4 @@
     * [[Sprint4]]
   * [[BurnDownChart]]
   * [[Sprint Planning]]
-* [[API]]
+* [[Reglas de programación]]
