@@ -52,5 +52,9 @@ Aspectos negativos:
 
 ## Pol
 Aspectos positivos:
+- Hemos conseguido tener una demo mínima.
+- Buen intercambio de ideas
 
 Aspectos negativos:
+- Falta de estructuración del proyecto.
+- Reuniones diarias. 
