@@ -5,8 +5,13 @@ Aspectos negativos:
 
 ## Adrià
 Aspectos positivos:
+- Paciencia de los que se han implicado.
+- 
 
 Aspectos negativos:
+- Falta de comunicación.
+- Refinamiento en las tareas.
+- Desconocimiento de las tareas de los otros miembros de grupo.
 
 ## Cindy:
 Aspectos Positivos:
@@ -32,8 +37,14 @@ Aspectos negativos:
 
 ## Romario
 Aspectos positivos:
+- Hubo gente que se ha implicado.
+- Hubo mas implicación del scrum master respecto al primer sprint.
+- 
 
 Aspectos negativos:
+- Falta de implicación en general.
+- Falta de reuniones en persona
+- Todo a última hora.
 
 ## Pol
 Aspectos positivos:
