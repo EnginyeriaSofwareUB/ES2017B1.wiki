@@ -6,7 +6,6 @@ Aspectos negativos:
 ## Adrià
 Aspectos positivos:
 - Paciencia de los que se han implicado.
-- 
 
 Aspectos negativos:
 - Falta de comunicación.
