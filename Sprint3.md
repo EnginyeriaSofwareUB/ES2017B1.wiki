@@ -1,7 +1,12 @@
 ## Michael
 Aspectos positivos:
-
+-
+-
+-
 Aspectos negativos:
+-
+-
+-
 
 ## Adrià
 Aspectos positivos:
